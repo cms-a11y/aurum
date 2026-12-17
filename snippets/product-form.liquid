@@ -232,7 +232,12 @@
       gap: 8px;
       width: 100%;
     }
-
+    #ProductSpecifications-{{ section.id }}-{{ block.id }} h3.product-specifications__set-heading {
+    font-size: calc(var(--heading-font-size) * 1.075);
+    margin-bottom: 21px;
+    color: var(--button-background-color-primary);
+    font-weight: 500;
+}
     #ProductSpecifications-{{ section.id }}-{{ block.id }}
     .product-specifications__item {
       display: flex;
