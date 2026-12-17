@@ -495,7 +495,7 @@
         "collection-4": {
           "type": "collection",
           "settings": {
-            "collection": "pendants-and-earrings",
+            "collection": "pendant-and-earring",
             "image": "shopify://shop_images/pendant_earrings_set_7e9bed07-b775-44f6-8a57-46c25b8dae62.png"
           }
         }
@@ -561,7 +561,7 @@
             "link_3": "shopify://collections/pendants",
             "image_4": "shopify://shop_images/Image.jpg",
             "title_4": "Pendants and Earrings",
-            "link_4": "shopify://collections/pendants-and-earrings"
+            "link_4": "shopify://collections/pendant-and-earring"
           },
           "blocks": {}
         }
