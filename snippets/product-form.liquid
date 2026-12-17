@@ -111,10 +111,10 @@
 
 {% when 'product_specifications' %}
   {%- assign set_products = product.metafields.custom.set_of_products.value -%}
-  <h1>{{ set_products }}</h1>
+ 
   {%- if set_products != blank -%}
     {%- assign spec_count = set_products.size -%}
-	<h1>{{ spec_count }}</h1>
+
   {%- else -%}
     {%- assign spec_count = 1 -%}
   {%- endif -%}
