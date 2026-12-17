@@ -161,6 +161,23 @@
         </div>
       {% endif %}
 
+{% if diamond_value != blank %}
+        <div class="product-specifications__item">
+          <div class="product-specifications__icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor"
+              stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12 8H28L36 17L20 34L4 17L12 8Z"/>
+  <path d="M4 17H36M12 8L20 34L28 8M12 8L16 17L20 34M28 8L24 17L20 34"/>
+</svg>
+          </div>
+          <div class="product-specifications__subtitle">Diamond Karat</div>
+          <div class="product-specifications__title">
+            {{ diamond_value | escape }}
+          </div>
+        </div>
+      {% endif %}
+
+	  
 	  {% if setting_value != blank %}
         <div class="product-specifications__item">
           <div class="product-specifications__icon">
