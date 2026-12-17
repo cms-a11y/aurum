@@ -540,7 +540,7 @@ html.no-js .product {
     width: 100%;
   }
   .product-media.product-media--layout-stacked_2_col_with_big_image .product-media__slider-slide.product-media__slider-slide--square:first-child, .product-media.product-media--layout-stacked_2_col_with_big_image .product-media__slider-slide.product-media__slider-slide--square:nth-child(5n+1) {
-    padding-top: calc(80% - 40px);
+    padding-top: calc(80% - 100px);
   }
   .product-media.product-media--layout-carousel.product-media--thumbnails-position-right .product-media__container {
     display: flex;
