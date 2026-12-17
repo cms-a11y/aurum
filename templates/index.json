@@ -481,7 +481,7 @@
         "collection-2": {
           "type": "collection",
           "settings": {
-            "collection": "earrings-1",
+            "collection": "earrings",
             "image": "shopify://shop_images/Earrings_75cbc08e-ead1-4d03-af6e-651d79d04321.png"
           }
         },
@@ -555,7 +555,7 @@
             "link_1": "shopify://collections/rings",
             "image_2": "shopify://shop_images/4_18_1.png",
             "title_2": "Earrings",
-            "link_2": "shopify://collections/earrings-1",
+            "link_2": "shopify://collections/earrings",
             "image_3": "shopify://shop_images/5_10.png",
             "title_3": "Pendants",
             "link_3": "shopify://collections/pendants",
