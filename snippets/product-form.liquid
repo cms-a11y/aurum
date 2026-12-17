@@ -111,13 +111,17 @@
 
 {% when 'product_specifications' %}
   {%- assign set_products = product.metafields.custom.set_of_products.value -%}
- 
-  {%- if set_products != blank -%}
-    {%- assign spec_count = set_products.size -%}
-
+  {%- assign spec_handles = '' -%}
+  {%- for set_item in set_products -%}
+    {%- assign spec_handles = spec_handles | append: set_item.handle | append: ',' -%}
+  {%- endfor -%}
+  {%- if spec_handles == blank -%}
+    {%- assign has_set = false -%}
+    {%- assign spec_handles = product.handle -%}
   {%- else -%}
-    {%- assign spec_count = 1 -%}
+    {%- assign has_set = true -%}
   {%- endif -%}
+  {%- assign spec_handle_list = spec_handles | split: ',' -%}
   <div
     class="product-specifications"
     id="ProductSpecifications-{{ section.id }}-{{ block.id }}"
@@ -129,14 +133,14 @@
       --spec-mobile-columns: {{ block.settings.mobile_columns }};
     "
     {{ block.shopify_attributes }}>
-    {%- for i in (1..spec_count) -%}
-      {%- if set_products != blank -%}
-        {%- assign p = set_products[forloop.index0] -%}
+    {%- for spec_handle in spec_handle_list -%}
+      {%- if has_set -%}
+        {%- assign p = all_products[spec_handle] -%}
       {%- else -%}
         {%- assign p = product -%}
       {%- endif -%}
       <div class="product-specifications__set-item" style="margin-bottom: 24px;">
-        {%- if set_products != blank -%}
+        {%- if has_set -%}
           <h3 class="product-specifications__set-heading">
             {%- if p.product_type != blank -%}{{ p.product_type | escape }}{%- else -%}{{ p.title | escape }}{%- endif -%}
           </h3>
