@@ -273,7 +273,7 @@
         "heading": "Video heading",
         "text_content": "<p>Discover the beauty of Tanzanite through a collection of thoughtfully crafted rings, where the gemstone's distinctive blue and violet tones take centre stage. From refined designs to more intricate creations accented with diamonds, each piece is designed to highlight the natural character, rarity and brilliance of Tanzanite.</p>",
         "button_label": "SHOP NOW",
-        "button_link": "shopify://collections/rings-1",
+        "button_link": "shopify://collections/rings",
         "button_style": "secondary-border",
         "aspect_ratio": "sixteen-nine",
         "video_type": "youtube_vimeo",
@@ -474,7 +474,7 @@
         "collection-1": {
           "type": "collection",
           "settings": {
-            "collection": "rings-1",
+            "collection": "rings",
             "image": "shopify://shop_images/Rings_afd5f50f-15d3-4e74-9d25-26e9376fd21b.png"
           }
         },
@@ -552,7 +552,7 @@
             "text_alignment": "center",
             "image_1": "shopify://shop_images/3_35.png",
             "title_1": "Rings",
-            "link_1": "shopify://collections/rings-1",
+            "link_1": "shopify://collections/rings",
             "image_2": "shopify://shop_images/4_18_1.png",
             "title_2": "Earrings",
             "link_2": "shopify://collections/earrings-1",
