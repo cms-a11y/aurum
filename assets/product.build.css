@@ -223,7 +223,7 @@ html.no-js .product {
   position: relative;
 }
 .product-media .product-media__slider-slide .product-media__image {
-  object-fit: contain;
+  object-fit: cover;
   object-position: var(--img-desktop-pos, center);
   width: 100%;
   height: auto;
