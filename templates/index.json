@@ -141,7 +141,8 @@
         "image_CMFBJH": {
           "type": "image",
           "settings": {
-            "image_mobile": "shopify://shop_images/diamond-rings.webp",
+            "image_desktop": "shopify://shop_images/main-home-slider.png",
+            "image_mobile": "shopify://shop_images/main-home-slider.png",
             "background_video_desktop": "shopify://files/videos/homebanner.mp4",
             "subheading": "New Collection 2026",
             "heading": "For Life's Most Meaningful Moments",
