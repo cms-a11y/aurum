@@ -713,7 +713,7 @@
       "type": "private-appointment-banner",
       "name": "Private appointment",
       "settings": {
-        "background_image": "shopify://shop_images/worker-view.webp",
+        "background_image": "shopify://shop_images/craftings.webp",
         "fallback_background": "#35151c",
         "image_position": "center center",
         "mobile_image_position": "center center",
