@@ -345,7 +345,7 @@ body #shopify-section-template--21604193009803__image_with_text_z3bfnD .image-wi
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 26px 12px;
   }
-
+h2.quote-banner__heading:after{bottom: -10px;}
   .product-specs__icon {
     width: 68px;
     height: 68px;
