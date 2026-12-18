@@ -611,6 +611,7 @@
   .slideshow:has(.slideshow__slider-video-button.is-active) .slideshow__slide-media-btn {
     bottom: 110px;
   }
+  .slideshow .slideshow__slide-box{ padding: 40px 16px;}
 }
 @media (max-width: 767.98px) {
   .slideshow .slideshow__slide-box.slideshow__slide-box--product-offset {
