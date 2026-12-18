@@ -531,7 +531,7 @@ html.no-js .product {
     padding-top: 50%;
   }
   .product-media.product-media--layout-stacked_2_col .product-media__slider-slide, .product-media.product-media--layout-stacked_2_col_with_big_image .product-media__slider-slide {
-    width: calc(50% - 8px);
+    width: 100%;
   }
   .product-media.product-media--layout-stacked_2_col .product-media__slider-slide.product-media__slider-slide--square, .product-media.product-media--layout-stacked_2_col_with_big_image .product-media__slider-slide.product-media__slider-slide--square {
     padding-top: calc(50% - 8px);
