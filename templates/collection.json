@@ -129,16 +129,16 @@
         "custom_class": ""
       }
     },
-    "community_gallery_mGeFyY": {
+    "community_gallery_TraGpk": {
       "type": "community-gallery",
       "blocks": {
-        "gallery_item_GKBnEz": {
+        "gallery_item_J9nrmY": {
           "type": "gallery_item",
           "settings": {
             "image": "shopify://shop_images/ring-front.webp",
             "video_url": "",
             "image_alt": "",
-            "product": "round-cut-tanzanite-diamond-ring-in-yellow-gold",
+            "product": "lunaria-ring-oval-cut-tanzanite-diamond-halo-ring-white-gold-qtab6346",
             "show_product_info": true,
             "show_product_price": false,
             "link": "",
@@ -147,13 +147,13 @@
             "custom_class": ""
           }
         },
-        "gallery_item_wFrgiY": {
+        "gallery_item_hahLcW": {
           "type": "gallery_item",
           "settings": {
-            "video": "shopify://files/videos/download.mp4",
+            "video": "shopify://files/videos/diamond-bgs.mp4",
             "video_url": "",
             "image_alt": "",
-            "product": "cushion-cut-tanzanite-diamond-halo-pendant-in-silver",
+            "product": "emerald-cut-tanzanite-diamond-set-in-white-gold",
             "show_product_info": true,
             "show_product_price": false,
             "link": "",
@@ -162,13 +162,13 @@
             "custom_class": ""
           }
         },
-        "gallery_item_X76FC6": {
+        "gallery_item_acMrzB": {
           "type": "gallery_item",
           "settings": {
             "image": "shopify://shop_images/diamond-ring-graphics.webp",
             "video_url": "",
             "image_alt": "",
-            "product": "amour-ring-heart-cut-tanzanite-diamond-ring-in-14k-yellow-gold",
+            "product": "cushion-cut-tanzanite-diamond-ring-white-gold-qtab6229",
             "show_product_info": true,
             "show_product_price": false,
             "link": "",
@@ -177,13 +177,13 @@
             "custom_class": ""
           }
         },
-        "gallery_item_VbGEdt": {
+        "gallery_item_i4nFbQ": {
           "type": "gallery_item",
           "settings": {
             "image": "shopify://shop_images/Image.jpg",
             "video_url": "",
             "image_alt": "",
-            "product": "cushion-cut-tanzanite-diamond-halo-pendant-in-silver-copy",
+            "product": "pear-trillion-cut-tanzanite-diamond-set-in-white-gold",
             "show_product_info": true,
             "show_product_price": false,
             "link": "",
@@ -192,13 +192,14 @@
             "custom_class": ""
           }
         },
-        "gallery_item_de6KkB": {
+        "gallery_item_xFXpwU": {
           "type": "gallery_item",
           "settings": {
             "image": "shopify://shop_images/diamond-rings.webp",
+            "video": "shopify://files/videos/diamond-bgs.mp4",
             "video_url": "",
             "image_alt": "",
-            "product": "asset-pack-36173807618-example-product-2",
+            "product": "eclipse-noire-ring-pear-cut-tanzanite-diamond-open-ring-white-gold-qtab6935",
             "show_product_info": true,
             "show_product_price": false,
             "link": "",
@@ -209,11 +210,11 @@
         }
       },
       "block_order": [
-        "gallery_item_GKBnEz",
-        "gallery_item_wFrgiY",
-        "gallery_item_X76FC6",
-        "gallery_item_VbGEdt",
-        "gallery_item_de6KkB"
+        "gallery_item_J9nrmY",
+        "gallery_item_hahLcW",
+        "gallery_item_acMrzB",
+        "gallery_item_i4nFbQ",
+        "gallery_item_xFXpwU"
       ],
       "name": "Community Gallery",
       "settings": {
@@ -228,6 +229,10 @@
         "button_link": "",
         "button_style": "secondary",
         "show_button_arrow": false,
+        "enable_popup": true,
+        "popup_button_label": "Shop Now",
+        "popup_show_price": false,
+        "popup_background": "#ffffff",
         "desktop_columns": 5,
         "tablet_columns": 3,
         "mobile_columns": 2,
@@ -237,7 +242,7 @@
         "full_width": false,
         "container_width": 1450,
         "heading_width": 700,
-        "background_color": "#FBF8EF",
+        "background_color": "#FAF5F0",
         "title_color": "#80152f",
         "text_color": "#a64c60",
         "accent_color": "#80152f",
@@ -252,6 +257,6 @@
   "order": [
     "plp-template",
     "jewellery_care_boxes_bLfVhJ",
-    "community_gallery_mGeFyY"
+    "community_gallery_TraGpk"
   ]
 }
