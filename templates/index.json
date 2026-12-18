@@ -633,7 +633,7 @@
       "type": "private-appointment-banner",
       "name": "Private appointment",
       "settings": {
-        "background_image": "shopify://shop_images/easy-about-us-bg.webp",
+        "background_image": "shopify://shop_images/about-2a.webp",
         "fallback_background": "#35151c",
         "image_position": "center center",
         "mobile_image_position": "center center",
